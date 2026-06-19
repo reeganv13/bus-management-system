@@ -1,0 +1,2 @@
+-- Initial Flyway migration placeholder.
+-- Business tables will be added with their respective modules.
